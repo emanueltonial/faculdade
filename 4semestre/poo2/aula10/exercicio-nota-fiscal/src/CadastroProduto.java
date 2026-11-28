@@ -17,7 +17,7 @@ public class CadastroProduto extends javax.swing.JInternalFrame implements Actio
     
     String tipo = "Revenda";
     
-    String situacao = "Ativo";Ativo
+    String situacao = "Ativo";
 
     public CadastroProduto() 
     {
